@@ -44,6 +44,10 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 
 <p align="center">
 
+<a href="https://csv-dataset-explorer.vercel.app/">
+    <img src="https://img.shields.io/badge/📊_CSV_DATASET_EXPLORER-2563EB?style=for-the-badge&logo=typescript&logoColor=white" alt="CSV Dataset Explorer Live Demo" />
+  </a>
+
   <a href="https://astro-pulse-eta.vercel.app/">
     <img src="https://img.shields.io/badge/🚀_ASTROPULSE_-0B3D91?style=for-the-badge&logo=nasa&logoColor=white" alt="AstroPulse Live Demo" />
   </a>
