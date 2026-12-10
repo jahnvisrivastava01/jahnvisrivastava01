@@ -45,7 +45,7 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 <p align="center">
 
 <a href="https://jahnvisrivastava01-finsight-app-qikqq3.streamlit.app/">
-    <img src="https://img.shields.io/badge/📈_FINSIGHT_DS_WORKBENCH-10B981?style=for-the-badge&logo=streamlit&logoColor=white" alt="FinSight DS Workbench Live Demo" />
+    <img src="https://img.shields.io/badge/📈_FINSIGHT-10B981?style=for-the-badge&logo=streamlit&logoColor=white" alt="FinSight DS Workbench Live Demo" />
   </a>
 
 <a href="https://csv-dataset-explorer.vercel.app/">
