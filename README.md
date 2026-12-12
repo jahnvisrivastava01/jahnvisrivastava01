@@ -44,6 +44,10 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 
 <p align="center">
 
+<a href="https://settlewise-theta.vercel.app/">
+    <img src="https://img.shields.io/badge/💸_SETTLEWISE-68803C?style=for-the-badge&logo=vercel&logoColor=white" alt="SettleWise Live Demo" />
+  </a>
+
 <a href="https://jahnvisrivastava01-finsight-app-qikqq3.streamlit.app/">
     <img src="https://img.shields.io/badge/📈_FINSIGHT-10B981?style=for-the-badge&logo=streamlit&logoColor=white" alt="FinSight DS Workbench Live Demo" />
   </a>
