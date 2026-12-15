@@ -12,9 +12,8 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 <a href="mailto:jahnvisrivastava0104@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
 
-───
 
-👩‍💻 About Me
+### 👩‍💻 About Me
 
 • 🎓 B.Tech Computer Science Engineering, Amity University Mumbai (2023–2027)
 • 🏦 Ex-Full Stack Developer Intern @ State Bank of India (Jun–Aug 2026) — built features with ASP.NET Core MVC, C#, Entity Framework Core & SQL Server
@@ -22,9 +21,9 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 • 🤖 Currently building AI-powered products — voice agents, career tools and LLM + RAG apps
 • 🏆Hackathon participant; I enjoy taking ideas from prototype to deployed product
 
-───
 
-🏗️ Notable Projects
+
+### 🏗️ Notable Projects
 
 • 🌫️ Mumbai AQI Forecaster
 • 📄 ResumeIQ (AI Resume Scanner)
@@ -38,9 +37,8 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 • 🌤️ Weather Dashboard
 • 🌐 Portfolio Website
 
-───
 
-🚀 Live Projects
+### 🚀 Live Projects
 
 <p align="center">
 
@@ -95,11 +93,11 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 
 </p>
 
-───
 
-🛠️ Tech Stack
 
-Languages
+### 🛠️ Tech Stack
+
+### Languages
 <p>
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -109,7 +107,7 @@ Languages
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
 </p>
 
-Frontend & Mobile
+### Frontend & Mobile
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
@@ -119,7 +117,7 @@ Frontend & Mobile
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
-Backend & APIs
+### Backend & APIs
 <p>
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
@@ -128,7 +126,7 @@ Backend & APIs
 <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 </p>
 
-AI / ML & Data
+### AI / ML & Data
 <p>
 <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
 <img src="https://img.shields.io/badge/Mistral_AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white"/>
@@ -140,7 +138,7 @@ AI / ML & Data
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
-Databases
+### Databases
 <p>
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
@@ -150,7 +148,7 @@ Databases
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 </p>
 
-Cloud, DevOps & Tools
+### Cloud, DevOps & Tools
 <p>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
@@ -161,23 +159,23 @@ Cloud, DevOps & Tools
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
-───
 
-📊 GitHub Stats
+
+### 📊 GitHub Stats
 
 <p align="center"> <img src="https://streak-stats.demolab.com?user=jahnvisrivastava01&theme=tokyonight&hide_border=true" alt="GitHub Streak"/> </p> <p align="center"> <img height="165" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="stats"/> <img height="165" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="top-langs"/> </p> <p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=jahnvisrivastava01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="trophies"/> </p> <p align="center"> <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=jahnvisrivastava01&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/> </p>
 
-📅 Contribution Graph
+### 📅 Contribution Graph
 
 <p align="center"> <img width="95%" src="https://ghchart.rshah.org/40c463/jahnvisrivastava01" alt="GitHub Contribution Graph"/> </p>
 
-───
 
-🌱 Interests
+
+### 🌱 Interests
 
 AI & LLM applications · Full stack web development · Backend & cloud · Data science · DSA · UI/UX
 
-───
+
 
 <p align="center">
 <i>Building scalable full-stack applications and AI-powered solutions — one deployed project at a time.</i>
