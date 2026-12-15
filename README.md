@@ -44,6 +44,10 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 
 <p align="center">
 
+<a href="https://relay62.onrender.com/">
+    <img src="https://img.shields.io/badge/🔗_RELAY62-F59E0B?style=for-the-badge&logo=fastapi&logoColor=white" alt="Relay62 Live Demo" />
+  </a>
+
 <a href="https://settlewise-theta.vercel.app/">
     <img src="https://img.shields.io/badge/💸_SETTLEWISE-68803C?style=for-the-badge&logo=vercel&logoColor=white" alt="SettleWise Live Demo" />
   </a>
