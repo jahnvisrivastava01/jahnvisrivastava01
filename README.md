@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Jahnvi Srivastava</h1>
 
-<h3 align="center">B.Tech CSE @ Amity University Mumbai · Full Stack Developer</h3>
+<h3 align="center">B.Tech CSE (2023-27) @ Amity University Mumbai · Full Stack Developer</h3>
 
 <p align="center">
-Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboards
+Full Stack (FastAPI · MERN ) • AI & Data Analytics • Interactive Dashboards
 </p>
 
 <p align="center">
@@ -15,32 +15,39 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 
 ### 👩‍💻 About Me
 
-• 🎓 B.Tech Computer Science Engineering, Amity University Mumbai (2023–2027)
-• 🏦 Ex-Full Stack Developer Intern @ State Bank of India (Jun–Aug 2026) — built features with ASP.NET Core MVC, C#, Entity Framework Core & SQL Server
-• 🧑‍🏫 Technical Lead (2024-25) , Google Developer Groups (GDG) On Campus — Amity University Mumbai
-• 🤖 Currently building AI-powered products — voice agents, career tools and LLM + RAG apps
-• 🏆Hackathon participant; I enjoy taking ideas from prototype to deployed product
+- 🎓 B.Tech Computer Science & Engineering (Data Science), Amity University Mumbai (2023–2027)
+- 🏦 Ex-Full Stack Developer Intern @ State Bank of India (Jun–Aug 2026) — built web features with ASP.NET Core MVC, C#, Entity Framework Core & SQL Server
+- 🧑‍🏫 Technical Lead (2024–25), Google Developer Groups (GDG) On Campus — Amity University Mumbai
+- 🤖 Building AI-powered products, voice agents, career utilities, LLM + RAG apps, and interactive analytics workbenches
+- 🏆 Active hackathon participant and DSA problem solver; focused on taking ideas from prototype to deployed product
 
 
 
 ### 🏗️ Notable Projects
 
-• 🌫️ Mumbai AQI Forecaster
-• 📄 ResumeIQ (AI Resume Scanner)
-• ☁️ Google Drive Clone
-• 📊 Indian Job Market Dashboard
-• 🤖 Mistral AI Chatbot
-• 🛒 Flipkart Clone
-• 📝 Job Portal API Backend
-• 🛍️ Zonify
-• 🌍 Smart Translator
-• 🌤️ Weather Dashboard
-• 🌐 Portfolio Website
+- 📉 CohortLens
+- 💸 SettleWise
+- 🔗 Relay62
+- 🌫️ Mumbai AQI Forecaster
+- 📄 ResumeIQ 
+- ☁️ Google Drive Clone
+- 📊 Indian Job Market Dashboard
+- 🤖 Mistral AI Chatbot
+- 🛒 Flipkart Clone
+- 📝 Job Portal API Backend
+- 🛍️ Zonify
+- 🌍 Smart Translator
+- 🌤️ Weather Dashboard
+- 🌐 Portfolio Website
 
 
 ### 🚀 Live Projects
 
 <p align="center">
+
+<a href="https://cohortlens-backend.onrender.com/docs">
+<img src="https://img.shields.io/badge/📉_COHORTLENS_API-0F766E?style=for-the-badge&logo=fastapi&logoColor=white" alt="CohortLens API & Docs" />
+</a>
 
 <a href="https://relay62.onrender.com/">
 <img src="https://img.shields.io/badge/🔗_RELAY62-F59E0B?style=for-the-badge&logo=fastapi&logoColor=white" alt="Relay62 Live Demo" />
@@ -61,7 +68,6 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 <a href="https://astro-pulse-eta.vercel.app/">
 <img src="https://img.shields.io/badge/🚀_ASTROPULSE_-0B3D91?style=for-the-badge&logo=nasa&logoColor=white" alt="AstroPulse Live Demo" />
 </a>
-
 
 <a href="https://mumbai-aqi-forecaster.onrender.com/">
 <img src="https://img.shields.io/badge/🌫️_AQI_FORECASTER-0EA5E9?style=for-the-badge" alt="Mumbai AQI Forecaster Live Demo" />
@@ -173,11 +179,10 @@ Full Stack (MERN · FastAPI) • AI / LLM Applications • Data Science Dashboar
 
 ### 🌱 Interests
 
-AI & LLM applications · Full stack web development · Backend & cloud · Data science · DSA · UI/UX
+AI & LLM applications · Full stack web development · Backend & cloud · Data science  · UI/UX
 
 
 
 <p align="center">
 <i>Building scalable full-stack applications and AI-powered solutions — one deployed project at a time.</i>
 </p>
-
