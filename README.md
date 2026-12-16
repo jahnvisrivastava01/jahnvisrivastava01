@@ -45,8 +45,8 @@ Full Stack (FastAPI · MERN ) • AI & Data Analytics • Interactive Dashboards
 
 <p align="center">
 
-<a href="https://cohortlens-backend.onrender.com/docs">
-<img src="https://img.shields.io/badge/📉_COHORTLENS_API-0F766E?style=for-the-badge&logo=fastapi&logoColor=white" alt="CohortLens API & Docs" />
+<a href="(https://cohort-lens-nine.vercel.app/)">
+<img src="https://img.shields.io/badge/📉_COHORTLENS-0F766E?style=for-the-badge&logo=fastapi&logoColor=white" alt="CohortLens API & Docs" />
 </a>
 
 <a href="https://relay62.onrender.com/">
