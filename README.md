@@ -73,6 +73,10 @@ Full Stack (FastAPI · MERN ) • AI & Data Analytics • Interactive Dashboards
 <img src="https://img.shields.io/badge/🌫️_AQI_FORECASTER-0EA5E9?style=for-the-badge" alt="Mumbai AQI Forecaster Live Demo" />
 </a>
 
+<a href="https://civichero-ai-1031858647860.asia-southeast1.run.app/">
+<img src="https://img.shields.io/badge/🏛️_CIVICHERO_AI-7C3AED?style=for-the-badge&logo=googlecloud&logoColor=white" alt="CivicHero AI Live Demo" />
+</a>
+
 <a href="https://resume-scanner-ai-363o.onrender.com/">
 <img src="https://img.shields.io/badge/📄_RESUMEIQ-14B8A6?style=for-the-badge" alt="ResumeIQ Live Demo" />
 </a>
