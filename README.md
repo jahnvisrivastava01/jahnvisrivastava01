@@ -46,7 +46,7 @@ Full Stack (FastAPI · MERN ) • AI & Data Analytics • Interactive Dashboards
 <p align="center">
 
 <a href="https://ticket-triage-engine.vercel.app/">
-<img src="https://img.shields.io/badge/🎫_TICKET_TRIAGE_ENGINE-0D9488?style=for-the-badge&logo=fastapi&logoColor=white" alt="Ticket Triage Engine Live Demo" />
+<img src="https://img.shields.io/badge/🎫_TICKET_TRIAGE_ENGINE-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Ticket Triage Engine Live Demo" />
 </a>
 
 <a href="https://cohort-lens-nine.vercel.app/">
