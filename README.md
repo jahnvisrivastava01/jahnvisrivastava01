@@ -45,6 +45,10 @@ Full Stack (FastAPI · MERN ) • AI & Data Analytics • Interactive Dashboards
 
 <p align="center">
 
+<a href="https://food-delivery-promo-simulator.onrender.com/">
+<img src="https://img.shields.io/badge/🍔_CRAVEOPTIMA-E11D48?style=for-the-badge&logo=render&logoColor=white" alt="CraveOptima Live Demo" />
+</a>
+
 <a href="https://ticket-triage-engine.vercel.app/">
 <img src="https://img.shields.io/badge/🎫_TICKET_TRIAGE_ENGINE-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Ticket Triage Engine Live Demo" />
 </a>
