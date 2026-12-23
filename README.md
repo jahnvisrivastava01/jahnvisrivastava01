@@ -44,15 +44,6 @@
   <a href="https://portfolio-website-beta-rouge.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio_Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website"/></a>
 </p>
 
-## 📁 Other Projects
-
-<p>
-  <img src="https://img.shields.io/badge/📝_Job_Portal_API_Backend-6B7280?style=for-the-badge" alt="Job Portal API Backend"/>
-  <img src="https://img.shields.io/badge/🛍️_Zonify-6B7280?style=for-the-badge" alt="Zonify"/>
-  <img src="https://img.shields.io/badge/🌍_Smart_Translator-6B7280?style=for-the-badge" alt="Smart Translator"/>
-  <img src="https://img.shields.io/badge/🌤️_Weather_Dashboard-6B7280?style=for-the-badge" alt="Weather Dashboard"/>
-</p>
-
 ---
 
 ## 🛠️ Tech Stack
