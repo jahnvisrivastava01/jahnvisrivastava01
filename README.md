@@ -15,7 +15,7 @@
 ## 👩‍💻 About Me
 
 - 🎓 **B.Tech CSE (Data Science)**, Amity University Mumbai (2023–2027)
-- 🏦 **Former Full Stack Developer Intern, State Bank of India** (Jun–Aug 2026): built web features with ASP.NET Core MVC, C#, Entity Framework Core and SQL Server
+- 🏦 **Full Stack Developer Intern, State Bank of India** (Jun–Aug 2026): built web features with ASP.NET Core MVC, C#, Entity Framework Core and SQL Server
 - 🧑‍🏫 **Technical Lead**, Google Developer Groups On Campus, Amity University Mumbai (2024–25)
 - 🤖 Building voice agents, career utilities, LLM + RAG apps and analytics workbenches
 - 🏆 Hackathon participant and DSA problem solver who likes taking ideas from prototype to deployed product
