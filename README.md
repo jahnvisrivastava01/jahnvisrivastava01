@@ -23,6 +23,24 @@
 
 ---
 
+## 🏗️ Notable Projects
+
+📉 CohortLens
+💸 SettleWise
+🔗 Relay62
+🌫️ Mumbai AQI Forecaster
+📄 ResumeIQ
+☁️ Google Drive Clone
+📊 Indian Job Market Dashboard
+🤖 Mistral AI Chatbot
+🛒 Flipkart Clone
+📝 Job Portal API Backend
+🛍️ Zonify
+🌍 Smart Translator
+🌤️ Weather Dashboard
+
+---
+
 ## 🚀 Live Projects
 
 <p>
