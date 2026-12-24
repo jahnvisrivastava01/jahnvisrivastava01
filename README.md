@@ -60,6 +60,7 @@
   <a href="https://astro-pulse-eta.vercel.app/"><img src="https://img.shields.io/badge/🚀_AstroPulse-0B3D91?style=for-the-badge&logo=nasa&logoColor=white" alt="AstroPulse"/></a>
   <a href="https://drive-iykg.onrender.com/"><img src="https://img.shields.io/badge/☁️_Google_Drive_Clone-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive Clone"/></a>
   <a href="https://flipkart-clone-eight-jet.vercel.app/"><img src="https://img.shields.io/badge/🛒_Flipkart_Clone-2874F0?style=for-the-badge&logo=vercel&logoColor=white" alt="Flipkart Clone"/></a>
+  <a href="https://password-generator-omega-ashy-38.vercel.app/"><img src="https://img.shields.io/badge/🔐_KeyGuard-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="KeyGuard"/></a>
   <a href="https://portfolio-website-beta-rouge.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio_Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website"/></a>
 </p>
 
